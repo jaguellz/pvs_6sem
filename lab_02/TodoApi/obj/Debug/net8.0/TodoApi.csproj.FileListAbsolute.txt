@@ -35,3 +35,4 @@
 /Users/alisher/Учеба/ПВС2/results/lab_02/TodoApi/obj/Debug/net8.0/TodoApi.pdb
 /Users/alisher/Учеба/ПВС2/results/lab_02/TodoApi/obj/Debug/net8.0/TodoApi.genruntimeconfig.cache
 /Users/alisher/Учеба/ПВС2/results/lab_02/TodoApi/obj/Debug/net8.0/ref/TodoApi.dll
+/Users/alisher/Учеба/ПВС2/results/lab_02/TodoApi/obj/Debug/net8.0/TodoApi.sourcelink.json
