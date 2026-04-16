@@ -1,0 +1,29 @@
+@model TodoApi.Models.Instructor
+@{
+    var courses = ViewData["Courses"] as IEnumerable<TodoApi.Models.SchoolViewModels.AssignedCourseData> ?? Enumerable.Empty<TodoApi.Models.SchoolViewModels.AssignedCourseData>();
+}
+
+<h1>Create Instructor</h1>
+<form asp-action="Create" method="post">
+    <div><label asp-for="LastName"></label><input asp-for="LastName" /></div>
+    <div><label asp-for="FirstMidName"></label><input asp-for="FirstMidName" /></div>
+    <div><label asp-for="HireDate"></label><input asp-for="HireDate" /></div>
+    <fieldset>
+        <legend>Courses</legend>
+        @foreach (var course in courses)
+        {
+            <label>
+                @if (course.Assigned)
+                {
+                    <input type="checkbox" name="selectedCourses" value="@course.CourseID" checked="checked" />
+                }
+                else
+                {
+                    <input type="checkbox" name="selectedCourses" value="@course.CourseID" />
+                }
+                @course.Title
+            </label><br />
+        }
+    </fieldset>
+    <button type="submit">Save</button>
+</form>

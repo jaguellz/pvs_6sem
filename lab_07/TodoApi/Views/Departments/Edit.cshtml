@@ -1,0 +1,12 @@
+@model TodoApi.Models.Department
+
+<h1>Edit Department</h1>
+<form asp-action="Edit" method="post">
+    <input type="hidden" asp-for="DepartmentID" />
+    <input type="hidden" name="Department.ConcurrencyToken" value="@Model.ConcurrencyToken" />
+    <div><label asp-for="Name"></label><input asp-for="Name" /></div>
+    <div><label asp-for="Budget"></label><input asp-for="Budget" /></div>
+    <div><label asp-for="StartDate"></label><input asp-for="StartDate" /></div>
+    <div><label asp-for="InstructorID"></label><select asp-for="InstructorID" asp-items="ViewBag.InstructorID"><option value="">None</option></select></div>
+    <button type="submit">Save</button>
+</form>

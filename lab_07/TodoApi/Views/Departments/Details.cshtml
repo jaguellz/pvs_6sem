@@ -1,0 +1,9 @@
+@model TodoApi.Models.Department
+
+<h1>Department Details</h1>
+<dl>
+    <dt>Name</dt><dd>@Model.Name</dd>
+    <dt>Budget</dt><dd>@Model.Budget</dd>
+    <dt>Start Date</dt><dd>@Model.StartDate.ToShortDateString()</dd>
+    <dt>Administrator</dt><dd>@Model.Administrator?.FullName</dd>
+</dl>

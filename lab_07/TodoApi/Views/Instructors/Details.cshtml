@@ -1,0 +1,16 @@
+@model TodoApi.Models.Instructor
+
+<h1>Instructor Details</h1>
+<dl>
+    <dt>Full Name</dt><dd>@Model.FullName</dd>
+    <dt>Hire Date</dt><dd>@Model.HireDate.ToShortDateString()</dd>
+    <dt>Office</dt><dd>@Model.OfficeAssignment?.Location</dd>
+</dl>
+
+<h2>Courses</h2>
+<ul>
+@foreach (var course in Model.Courses)
+{
+    <li>@course.Title</li>
+}
+</ul>

@@ -1,0 +1,9 @@
+@model TodoApi.Models.Course
+
+<h1>Course Details</h1>
+<dl>
+    <dt>Number</dt><dd>@Model.CourseID</dd>
+    <dt>Title</dt><dd>@Model.Title</dd>
+    <dt>Credits</dt><dd>@Model.Credits</dd>
+    <dt>Department</dt><dd>@Model.Department?.Name</dd>
+</dl>

@@ -1,0 +1,21 @@
+@model IEnumerable<TodoApi.Models.Department>
+
+<h1>Departments</h1>
+<p><a asp-action="Create">Create New</a></p>
+<table>
+    <thead>
+        <tr><th>Name</th><th>Budget</th><th>Start Date</th><th>Administrator</th><th></th></tr>
+    </thead>
+    <tbody>
+    @foreach (var item in Model)
+    {
+        <tr>
+            <td>@item.Name</td>
+            <td>@item.Budget</td>
+            <td>@item.StartDate.ToShortDateString()</td>
+            <td>@item.Administrator?.FullName</td>
+            <td><a asp-action="Edit" asp-route-id="@item.DepartmentID">Edit</a> | <a asp-action="Details" asp-route-id="@item.DepartmentID">Details</a> | <a asp-action="Delete" asp-route-id="@item.DepartmentID">Delete</a></td>
+        </tr>
+    }
+    </tbody>
+</table>

@@ -1,0 +1,58 @@
+{
+  "Version": 1,
+  "Hash": "8IdH0MVFANPsMbIRn//jvHe/cEXP3KeDe1bA9eRFKbI=",
+  "Source": "TodoApi",
+  "BasePath": "_content/TodoApi",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "TodoApi/wwwroot",
+      "Source": "TodoApi",
+      "ContentRoot": "/Users/alisher/Учеба/ПВС2/results/lab_04/TodoApi/wwwroot/",
+      "BasePath": "_content/TodoApi",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "/Users/alisher/Учеба/ПВС2/results/lab_04/TodoApi/wwwroot/index.html",
+      "SourceId": "TodoApi",
+      "SourceType": "Discovered",
+      "ContentRoot": "/Users/alisher/Учеба/ПВС2/results/lab_04/TodoApi/wwwroot/",
+      "BasePath": "_content/TodoApi",
+      "RelativePath": "index.html",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot/index.html"
+    },
+    {
+      "Identity": "/Users/alisher/Учеба/ПВС2/results/lab_04/TodoApi/wwwroot/js/chat.js",
+      "SourceId": "TodoApi",
+      "SourceType": "Discovered",
+      "ContentRoot": "/Users/alisher/Учеба/ПВС2/results/lab_04/TodoApi/wwwroot/",
+      "BasePath": "_content/TodoApi",
+      "RelativePath": "js/chat.js",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot/js/chat.js"
+    }
+  ]
+}

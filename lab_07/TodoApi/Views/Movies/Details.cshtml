@@ -1,0 +1,10 @@
+@model TodoApi.Models.Movie
+
+<h1>Movie Details</h1>
+<dl>
+    <dt>Title</dt><dd>@Model.Title</dd>
+    <dt>Release Date</dt><dd>@Model.ReleaseDate.ToShortDateString()</dd>
+    <dt>Genre</dt><dd>@Model.Genre</dd>
+    <dt>Price</dt><dd>@Model.Price</dd>
+    <dt>Rating</dt><dd>@Model.Rating</dd>
+</dl>

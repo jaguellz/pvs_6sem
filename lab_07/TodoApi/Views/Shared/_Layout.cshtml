@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - TodoApi</title>
+</head>
+<body>
+    <header>
+        <nav>
+            <a asp-controller="Home" asp-action="Index">Home</a> |
+            <a href="/api/TodoItems">Todo API</a> |
+            <a asp-controller="Students" asp-action="Index">Students</a> |
+            <a asp-controller="Courses" asp-action="Index">Courses</a> |
+            <a asp-controller="Departments" asp-action="Index">Departments</a> |
+            <a asp-controller="Instructors" asp-action="Index">Instructors</a> |
+            <a asp-controller="Movies" asp-action="Index">Movies</a> |
+            <a href="/swagger">Swagger</a> |
+            <a href="/index.html">Chat</a>
+        </nav>
+        <hr />
+    </header>
+    <main role="main">
+        @RenderBody()
+    </main>
+</body>
+</html>

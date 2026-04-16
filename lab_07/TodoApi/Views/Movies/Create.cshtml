@@ -1,0 +1,11 @@
+@model TodoApi.Models.Movie
+
+<h1>Create Movie</h1>
+<form asp-action="Create" method="post">
+    <div><label asp-for="Title"></label><input asp-for="Title" /></div>
+    <div><label asp-for="ReleaseDate"></label><input asp-for="ReleaseDate" /></div>
+    <div><label asp-for="Genre"></label><input asp-for="Genre" /></div>
+    <div><label asp-for="Price"></label><input asp-for="Price" /></div>
+    <div><label asp-for="Rating"></label><input asp-for="Rating" /></div>
+    <button type="submit">Save</button>
+</form>

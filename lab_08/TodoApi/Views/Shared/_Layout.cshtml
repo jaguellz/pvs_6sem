@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>@ViewData["Title"] - Contoso University</title>
+</head>
+<body>
+    <header>
+        <nav>
+            <a asp-controller="Home" asp-action="Index">Contoso University</a> |
+            <a asp-controller="Home" asp-action="About">About</a> |
+            <a asp-controller="Students" asp-action="Index">Students</a> |
+            <a asp-controller="Courses" asp-action="Index">Courses</a> |
+            <a asp-controller="Instructors" asp-action="Index">Instructors</a> |
+            <a asp-controller="Departments" asp-action="Index">Departments</a> |
+            <a asp-controller="Movies" asp-action="Index">Movies</a>
+        </nav>
+    </header>
+    <div class="container">
+        <main role="main" class="pb-3">
+            @RenderBody()
+        </main>
+    </div>
+    <footer class="border-top footer text-muted">
+        <div class="container">
+            &copy; 2021 - Contoso University
+        </div>
+    </footer>
+</body>
+</html>

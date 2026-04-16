@@ -1,0 +1,8 @@
+@model TodoApi.Models.Course
+
+<h1>Delete Course</h1>
+<p>Are you sure you want to delete <strong>@Model.Title</strong>?</p>
+<form asp-action="Delete" method="post">
+    <input type="hidden" asp-for="CourseID" />
+    <button type="submit">Delete</button>
+</form>

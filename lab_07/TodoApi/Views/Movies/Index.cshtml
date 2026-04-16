@@ -1,0 +1,45 @@
+@model TodoApi.Models.MovieGenreViewModel
+
+<h1>Movies</h1>
+
+<form asp-action="Index" method="get">
+    <p>
+        Genre:
+        <select asp-for="MovieGenre" asp-items="Model.Genres">
+            <option value="">All</option>
+        </select>
+        Title: <input asp-for="SearchString" />
+        <input type="submit" value="Filter" />
+        <a asp-action="Create">Create New</a>
+    </p>
+</form>
+
+<table>
+    <thead>
+        <tr>
+            <th>Title</th>
+            <th>Release Date</th>
+            <th>Genre</th>
+            <th>Price</th>
+            <th>Rating</th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+    @foreach (var item in Model.Movies ?? Enumerable.Empty<Movie>())
+    {
+        <tr>
+            <td>@item.Title</td>
+            <td>@item.ReleaseDate.ToShortDateString()</td>
+            <td>@item.Genre</td>
+            <td>@item.Price</td>
+            <td>@item.Rating</td>
+            <td>
+                <a asp-action="Edit" asp-route-id="@item.Id">Edit</a> |
+                <a asp-action="Details" asp-route-id="@item.Id">Details</a> |
+                <a asp-action="Delete" asp-route-id="@item.Id">Delete</a>
+            </td>
+        </tr>
+    }
+    </tbody>
+</table>

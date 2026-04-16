@@ -1,0 +1,28 @@
+@model Department
+
+@{
+    ViewData["Title"] = "Department Details";
+}
+
+<h1>Details</h1>
+
+<div>
+    <h4>Department</h4>
+    <hr />
+    <dl class="row">
+        <dt class="col-sm-2">Name</dt>
+        <dd class="col-sm-10">@Html.DisplayFor(model => model.Name)</dd>
+        <dt class="col-sm-2">Budget</dt>
+        <dd class="col-sm-10">@Html.DisplayFor(model => model.Budget)</dd>
+        <dt class="col-sm-2">Start Date</dt>
+        <dd class="col-sm-10">@Html.DisplayFor(model => model.StartDate)</dd>
+        <dt class="col-sm-2">Administrator</dt>
+        <dd class="col-sm-10">@Html.DisplayFor(model => model.Administrator.FullName)</dd>
+        <dt class="col-sm-2">Concurrency Token</dt>
+        <dd class="col-sm-10">@Utility.GetLastChars(Model.ConcurrencyToken)</dd>
+    </dl>
+</div>
+<div>
+    <a asp-action="Edit" asp-route-id="@Model.DepartmentID">Edit</a> |
+    <a asp-action="Index">Back to List</a>
+</div>

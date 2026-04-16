@@ -1,0 +1,21 @@
+@model IEnumerable<TodoApi.Models.Course>
+
+<h1>Courses</h1>
+<p><a asp-action="Create">Create New</a></p>
+<table>
+    <thead>
+        <tr><th>Number</th><th>Title</th><th>Credits</th><th>Department</th><th></th></tr>
+    </thead>
+    <tbody>
+    @foreach (var item in Model)
+    {
+        <tr>
+            <td>@item.CourseID</td>
+            <td>@item.Title</td>
+            <td>@item.Credits</td>
+            <td>@item.Department?.Name</td>
+            <td><a asp-action="Edit" asp-route-id="@item.CourseID">Edit</a> | <a asp-action="Details" asp-route-id="@item.CourseID">Details</a> | <a asp-action="Delete" asp-route-id="@item.CourseID">Delete</a></td>
+        </tr>
+    }
+    </tbody>
+</table>

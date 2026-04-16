@@ -1,0 +1,9 @@
+@model TodoApi.Models.Student
+
+<h1>Create Student</h1>
+<form asp-action="Create" method="post">
+    <div><label asp-for="LastName"></label><input asp-for="LastName" /></div>
+    <div><label asp-for="FirstMidName"></label><input asp-for="FirstMidName" /></div>
+    <div><label asp-for="EnrollmentDate"></label><input asp-for="EnrollmentDate" /></div>
+    <button type="submit">Save</button>
+</form>

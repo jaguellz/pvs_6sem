@@ -1,0 +1,10 @@
+@model TodoApi.Models.Department
+
+<h1>Delete Department</h1>
+<p>@ViewData["ConcurrencyErrorMessage"]</p>
+<p>Are you sure you want to delete <strong>@Model.Name</strong>?</p>
+<form asp-action="Delete" method="post">
+    <input type="hidden" asp-for="DepartmentID" />
+    <input type="hidden" asp-for="ConcurrencyToken" />
+    <button type="submit">Delete</button>
+</form>
